@@ -1,0 +1,8 @@
+- Icon ưu tiên Solar collection qua @iconify/react (linear cho thường, bold cho active/đậm). Nếu Solar không có icon phù hợp, phải báo cho tôi trước khi dùng bộ khác
+- Tên file, folder phải ở dạng kebab-case
+- Không tự viết lại những function có sẵn, tận dụng lodash-es
+- Không tự ý bật server, nó đã được bật sẵn ở port 5200. Nếu chưa, hãy yêu cầu tôi giúp
+- Màn hình HU cố định 1920×1080 (14.6", 16:9), không responsive, không co giãn. Mọi element trong stage luôn dùng px HU cố định; zoom ở toolbar chỉ là scale hiển thị, không bao giờ đổi layout
+- Cấm tuyệt đối Tailwind JIT arbitrary values (mọi utility dạng bracket `bg-[#...]`, `text-[12px]`, `w-[76px]`, `shadow-[...]`). Muốn dùng giá trị mới thì phải tạo token: màu/cỡ chữ/radius/shadow trong `@theme` của `src/style.css`, kích thước px HU chính xác dùng constants trong `src/constants/hu-display.ts`. Scale utilities thường (`p-4`, `gap-6`, `w-11`) dùng bình thường
+- Màu nền dark của HU dùng họ midnight (`night-*` nền, `fog-*` chữ/icon) — không dùng pure black hay gray trung tính không hue. Bảng màu + nguồn: `docs/research/dark-surface-palette-midnight-space-gray.md`
+- Luôn suy nghĩ là UI sẽ hiển thị như thế nào trên HU trước, và sử dụng kích thước cho phù hợp

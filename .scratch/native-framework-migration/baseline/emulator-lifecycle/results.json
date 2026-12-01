@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "renderer provenance compose",
+    "status": "FAIL",
+    "detail": "native"
+  },
+  {
+    "scenario": "fresh launch defaults white",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "background process death confirmed",
+    "status": "FAIL",
+    "detail": "{\"before\": \"\", \"after_kill\": \"\"}"
+  },
+  {
+    "scenario": "new process restores silver",
+    "status": "FAIL",
+    "detail": "{\"restored_pid\": \"\", \"paint\": [\"B\\u1ea1c\"]}"
+  },
+  {
+    "scenario": "framework Activity relaunch confirmed",
+    "status": "PASS",
+    "detail": "density configuration change; framework event and same process required"
+  },
+  {
+    "scenario": "Activity recreation retains silver",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  }
+]

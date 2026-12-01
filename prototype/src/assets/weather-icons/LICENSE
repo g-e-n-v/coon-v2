@@ -1,0 +1,16 @@
+The works contained in this directory were created by amCharts (https://www.amcharts.com/)
+and are licensed under Creative Commons Attribution 4.0 International Public License:
+
+https://creativecommons.org/licenses/by/4.0/
+
+Source: https://www.amcharts.com/free-animated-svg-weather-icons/
+
+Coon uses the official static SVG variants without animation. Android adaptations
+in src/main/res/drawable/ic_wx_*.xml preserve the source shapes, colors, strokes,
+and transforms; SVG blur/drop shadows are omitted because VectorDrawable does
+not support SVG filters. Dashed rain lines are represented by their visible
+solid segments, retaining the source round caps. SVG view boxes and Android
+viewports are cropped to the visible artwork with a small safety margin, removing
+the source pack's large transparent outer padding without enlarging layout boxes.
+
+If in doubt, email amCharts at contact@amcharts.com

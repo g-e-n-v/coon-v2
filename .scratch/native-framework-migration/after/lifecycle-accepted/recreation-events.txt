@@ -1,0 +1,36 @@
+         1794150828.729  1650  1674 I configuration_changed: 7168
+         1794150828.731  1650  1674 I am_uid_stopped: 10065
+         1794150828.731  1650  1674 I am_kill : [0,14304,com.android.inputmethod.latin,200,kill all background except]
+         1794150828.731  1650  1674 I am_schedule_service_restart: [0,com.android.inputmethod.latin/.LatinIME,1000]
+         1794150828.739  1650  1674 I am_relaunch_resume_activity: [0,82937873,196,app.coon/.MainActivity]
+         1794150828.743 16740 16740 I am_on_paused_called: [0,app.coon.MainActivity,performPause]
+         1794150828.747 16740 16740 I am_on_stop_called: [0,app.coon.MainActivity,handleRelaunchActivity]
+         1794150828.748 16740 16740 I am_on_destroy_called: [0,app.coon.MainActivity,performDestroy]
+         1794150828.765  1490  1490 I sf_frame_dur: [app.coon/app.coon.MainActivity#0,0,1,0,0,0,0,0]
+         1794150828.773 16740 16740 I am_on_create_called: [0,app.coon.MainActivity,performCreate]
+         1794150828.777  1650  3359 I am_uid_active: 10015
+         1794150828.787  1650  1704 I am_proc_died: [0,14224,com.android.launcher3,100,4]
+         1794150828.787  1650  1704 I am_schedule_service_restart: [0,com.android.launcher3/.notification.NotificationListener,10944]
+         1794150828.787  1650  1704 I am_uid_stopped: 10030
+         1794150828.787 16740 16740 I am_on_start_called: [0,app.coon.MainActivity,handleStartActivity]
+         1794150828.788  1650  1704 I am_mem_factor: [1,0]
+         1794150828.790 16740 16740 I am_on_resume_called: [0,app.coon.MainActivity,RESUME_ACTIVITY]
+         1794150828.848  1650  1665 I am_meminfo: [236994560,5205422080,0,193712128,237765632]
+         1794150828.854  1650  1665 I am_pss  : [2057,10018,com.android.dialer,25758720,18153472,0,114278400,1,18,5]
+         1794150828.859  1650  1665 I am_pss  : [2308,10014,com.android.providers.calendar,9745408,4386816,0,92364800,1,18,4]
+         1794150828.866  1650  1665 I am_pss  : [1896,10020,android.ext.services,8134656,3133440,0,87609344,1,4,6]
+         1794150828.870  1650  1665 I am_pss  : [2208,10068,com.android.printspooler,8644608,4030464,0,86622208,1,18,4]
+         1794150828.876  1650  1665 I am_pss  : [2038,10019,com.android.cellbroadcastreceiver,11626496,6639616,0,91779072,1,18,5]
+         1794150828.888  1650  1665 I am_pss  : [1852,1000,com.android.settings,30456832,17948672,0,131219456,1,18,6]
+         1794150828.892  1650  1665 I am_pss  : [2185,10058,com.android.smspush,7413760,3022848,0,82595840,1,5,4]
+         1794150828.897  1650  1665 I am_pss  : [2130,1068,com.android.se,7421952,3014656,0,83435520,1,0,4]
+         1794150828.902  1650  1665 I am_pss  : [1845,1001,com.android.phone,30377984,21188608,0,130830336,1,0,5]
+         1794150828.932  1650  1665 I am_pss  : [1782,10028,com.android.systemui,77740032,57765888,0,196939776,1,0,8]
+         1794150828.948  1650  1665 I am_pss  : [1650,1000,system,130514944,113029120,0,268292096,1,0,10]
+         1794150828.950  1650  1713 I commit_sys_config_file: [settings-2-0,6]
+         1794150829.734  1650  1666 I am_uid_running: 10065
+         1794150829.745  1650  1668 I am_proc_start: [0,16794,10065,com.android.inputmethod.latin,service,com.android.inputmethod.latin/.LatinIME]
+         1794150829.752  1650  3359 I am_proc_bound: [0,16794,com.android.inputmethod.latin]
+         1794150829.753  1650  3359 I am_uid_active: 10065
+         1794150829.768  1650  3359 I commit_sys_config_file: [input-subtypes,4]
+         1794150830.496  1650  1713 I commit_sys_config_file: [settings-2-0,4]

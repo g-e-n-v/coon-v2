@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# CodeGraph MCP (https://github.com/colbymchenry/codegraph) — project-local.
+# Index lives in .codegraph/ (gitignored); rebuild with `codegraph index` after upgrades.
+mcp add codegraph --type stdio --command "$(command -v codegraph)" --args serve --args --mcp

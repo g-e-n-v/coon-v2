@@ -1,0 +1,17 @@
+ M build.gradle.kts
+ M docs/adr/0002-compose-only-ui.md
+ M docs/adr/0004-hilt-di.md
+ M docs/adr/0006-mvvm-pragmatic.md
+ M docs/adr/0007-building-block-feature-anatomy.md
+ M docs/adr/0009-datastore-first.md
+ M docs/adr/0011-coon-deeplink-scheme.md
+ M docs/architecture.md
+ M prototype/src/routes/coon/_shell/home.tsx
+ M src/main/AndroidManifest.xml
+ M src/main/java/app/coon/MainActivity.kt
+ M src/main/java/app/coon/app/CoonStage.kt
+ M src/test/java/app/coon/feature/home/data/datasource/system/SystemThemeDataSourceTest.kt
+?? .scratch/native-framework-migration/
+?? docs/adr/0020-native-framework-runtime.md
+?? docs/research/flyme-auto-theme-integration.md
+?? src/main/res/values/themes.xml

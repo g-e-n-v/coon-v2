@@ -1,0 +1,7 @@
+Starting: Intent { cmp=app.coon/.MainActivity }
+Status: ok
+Activity: app.coon/.MainActivity
+ThisTime: 705
+TotalTime: 705
+WaitTime: 745
+Complete

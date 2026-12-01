@@ -1,0 +1,15 @@
+[versions]
+agp = "9.3.1"
+compileSdk = "37"
+kotlin = "2.4.21"
+junit = "4.13.2"
+ktlintPlugin = "14.2.0"
+detekt = "2.0.0-alpha.6"
+
+[libraries]
+junit = { module = "junit:junit", version.ref = "junit" }
+
+[plugins]
+coon-android-application = { id = "com.android.application", version.ref = "agp" }
+coon-ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlintPlugin" }
+coon-detekt = { id = "dev.detekt", version.ref = "detekt" }

@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Lexend Variable", Roboto, sans-serif;
+  --font-num: "Roboto Mono Variable", monospace;
+
+  --text-display: 88px;
+  --text-display--line-height: 1.05;
+  --text-display--font-weight: 500;
+
+  --text-title: 44px;
+  --text-title--line-height: 1.2;
+  --text-title--font-weight: 500;
+
+  --text-heading: 36px;
+  --text-heading--line-height: 1.2;
+  --text-heading--font-weight: 500;
+
+  --text-body-plus: 32px;
+  --text-body-plus--line-height: 1.2;
+  --text-body-plus--font-weight: 400;
+
+  --text-body: 28px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 300;
+
+  --text-caption: 24px;
+  --text-caption--line-height: 1.2;
+  --text-caption--font-weight: 300;
+
+  --text-micro: 20px;
+  --text-micro--line-height: 1.2;
+  --text-micro--font-weight: 300;
+
+  --text-chrome-time: 36px;
+  --text-chrome-time--line-height: 1.1;
+  --text-chrome-time--font-weight: 400;
+
+  --text-rail-clock: 56px;
+  --text-rail-clock--line-height: 1;
+  --text-rail-clock--font-weight: 400;
+
+  --text-tool-2xs: 11px;
+  --text-tool-xs: 12px;
+  --text-tool-sm: 15px;
+  --text-tool-md: 16px;
+  --text-hu-note: 26px;
+  --text-hu-annotation: 14px;
+  --text-hu-micro: 15px;
+
+  --color-night-900: oklch(0.195 0.013 264.2);
+  --color-night-850: oklch(0.22 0.016 256.8);
+  --color-night-800: oklch(0.243 0.016 264.2);
+  --color-night-700: oklch(0.267 0.015 256.8);
+  --color-night-600: oklch(0.33 0.015 252.3);
+  --color-night-500: oklch(0.384 0.018 254.7);
+  --color-night-400: oklch(0.425 0.017 254.7);
+
+  --color-canvas: oklch(0.274 0.018 251.9);
+  --color-canvas-dot: oklch(0.292 0.02 260.6);
+
+  --color-fog-100: oklch(0.934 0.007 268.5);
+  --color-fog-200: oklch(0.857 0.014 248);
+  --color-fog-300: oklch(0.677 0.016 254.6);
+  --color-fog-400: oklch(0.606 0.022 267.2);
+  --color-fog-500: oklch(0.537 0.005 258.3);
+
+  --color-accent-azure-900: oklch(0.31 0.052 244.4);
+  --color-accent-azure-800: oklch(0.511 0.096 243);
+  --color-accent-azure-700: oklch(0.525 0.097 243.3);
+  --color-accent-azure-600: #006eb1;
+  --color-accent-azure-300: oklch(0.836 0.073 241.3);
+  --color-accent-azure-400: oklch(0.608 0.088 241.7);
+  --color-accent-primary-ink: var(--color-accent-azure-600);
+
+  --color-mode-adaptive: oklch(0.511 0.096 243);
+  --color-mode-eco: oklch(0.499 0.096 156.7);
+  --color-mode-comfort: oklch(0.529 0.137 288.5);
+  --color-mode-sport: oklch(0.52 0.146 27.9);
+
+  --color-mode-adaptive-ink: var(--color-accent-azure-600);
+  --color-mode-eco-ink: oklch(0.491 0.112 157.1);
+  --color-mode-comfort-ink: oklch(0.51 0.188 294.8);
+  --color-mode-sport-ink: oklch(0.514 0.167 30);
+
+  --color-warning-amber-900: oklch(0.332 0.073 50.2);
+  --color-warning-amber-800: oklch(0.525 0.111 55.9);
+  --color-warning-amber-700: oklch(0.523 0.108 58.1);
+  --color-warning-amber-300: oklch(0.816 0.097 59.7);
+
+  --color-overlay-grid: oklch(0.754 0.139 232.7);
+  --color-overlay-grid-soft: oklch(0.579 0.105 232.8);
+
+  --color-paper-bg: oklch(0.97 0.003 264.5);
+  --color-paper-ink: oklch(0.243 0.015 261.7);
+  --color-paper-muted: oklch(0.551 0.023 264.4);
+  --color-paper-border: oklch(0.891 0.01 267.4);
+
+  --radius-hu-tile: 24px;
+  --radius-hu-pill: 20px;
+  --radius-hu-panel: 28px;
+
+  --shadow-stage: 0 18px 60px oklch(0 0 0 / 55%);
+
+  --color-glass-surface: oklch(1 0 0 / 76%);
+  --color-glass-surface-strong: oklch(1 0 0 / 90%);
+  --color-modal-surface: oklch(1 0 0 / 94%);
+  --color-glass-hover: oklch(1 0 0 / 48%);
+  --color-glass-inset: oklch(0.287 0.036 268.5 / 8%);
+  --color-glass-tint: oklch(0.944 0.015 245);
+  --color-glass-tint-border: oklch(0.876 0.03 245);
+
+  --color-warning-tint: oklch(0.946 0.015 61.3);
+  --color-warning-tint-border: oklch(0.902 0.037 61.3);
+  --color-warning-ink: oklch(0.525 0.111 55.9);
+
+  --color-glass-ink: oklch(0.287 0.036 268.5);
+  --color-glass-muted: oklch(0.287 0.036 268.5 / 58%);
+  --color-glass-faint: oklch(0.287 0.036 268.5 / 40%);
+
+  --shadow-glass: 0 0 oklch(0 0 0 / 0%);
+  --shadow-glass-lift: 0 0 oklch(0 0 0 / 0%);
+}
+
+:root {
+  --bg-stage-day: linear-gradient(
+    115deg,
+    oklch(0.928 0.017 271.2) 0%,
+    oklch(0.924 0.025 296.1) 38%,
+    oklch(0.927 0.022 286) 70%,
+    oklch(0.94 0.017 337.6) 100%
+  );
+  --bg-stage-night: linear-gradient(
+    115deg,
+    oklch(0.2 0.012 264.2) 0%,
+    oklch(0.228 0.016 256.8) 38%,
+    oklch(0.22 0.014 250) 70%,
+    oklch(0.242 0.018 244.4) 100%
+  );
+}
+
+button {
+  @apply cursor-pointer;
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, box-shadow;
+    transition-duration: 200ms;
+    transition-timing-function: ease-out;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      transition-duration: 0ms;
+    }
+  }
+}
+
+.dark {
+  --color-accent-primary-ink: var(--color-accent-azure-300);
+
+  --color-mode-adaptive-ink: var(--color-accent-azure-300);
+  --color-mode-eco-ink: oklch(0.734 0.112 157.1);
+  --color-mode-comfort-ink: oklch(0.779 0.126 294.8);
+  --color-mode-sport-ink: oklch(0.787 0.124 30);
+
+  --color-glass-surface: oklch(0.335 0.028 258 / 52%);
+  --color-glass-surface-strong: oklch(0.399 0.034 258 / 78%);
+  --color-modal-surface: oklch(0.262 0.022 258 / 97%);
+  --color-glass-hover: oklch(1 0 0 / 8%);
+  --color-glass-inset: oklch(0.124 0.014 260 / 35%);
+  --color-glass-tint: oklch(0.358 0.042 246);
+  --color-glass-tint-border: oklch(0.446 0.058 245);
+
+  --color-warning-tint: oklch(0.379 0.013 61.3);
+  --color-warning-tint-border: oklch(0.49 0.026 61.3);
+  --color-warning-ink: oklch(0.816 0.097 55.9);
+
+  --color-glass-ink: oklch(0.934 0.007 268.5);
+  --color-glass-muted: oklch(0.934 0.007 268.5 / 62%);
+  --color-glass-faint: oklch(0.934 0.007 268.5 / 40%);
+
+  --shadow-glass: 0 12px 32px oklch(0.124 0.014 260 / 45%), 0 2px 8px oklch(0.124 0.014 260 / 30%);
+  --shadow-glass-lift: 0 16px 40px oklch(0.124 0.014 260 / 55%), 0 4px 12px oklch(0.124 0.014 260 / 35%);
+}

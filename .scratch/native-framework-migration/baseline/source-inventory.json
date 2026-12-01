@@ -1,0 +1,334 @@
+[
+  {
+    "path": "GLOSSARY.md",
+    "sha256": "b010f1bb3585ee2651fc527b867b7cef6675b7305c1aad2db2e78c9d25748d94"
+  },
+  {
+    "path": "build.gradle.kts",
+    "sha256": "11b4c24b83b34f4f287540e96b5ab97a22c89601ddf77be78f323d86e4b03128"
+  },
+  {
+    "path": "config/detekt.yml",
+    "sha256": "be539b4336de4065da22e6b6bd6fb8053fe322fcda42c21b6243cd87e453e5d2"
+  },
+  {
+    "path": "docs/adr/0001-pin-build-to-ihu689g.md",
+    "sha256": "304a7e8b1a6487e9a00d53b181a2ab9eed9d9380bd8a1841b748276374ce5307"
+  },
+  {
+    "path": "docs/adr/0002-compose-only-ui.md",
+    "sha256": "474af9ac9324631afef36280087e95a66f317fc072676398a92f4987b44f349f"
+  },
+  {
+    "path": "docs/adr/0003-single-module-package-by-feature.md",
+    "sha256": "b94405f7328d7f178f948ddc7daa96300295bc64a388599a0aa8a06b7c185e55"
+  },
+  {
+    "path": "docs/adr/0004-hilt-di.md",
+    "sha256": "2f757b60face3ff7675f63ebc9c5edb89fc00ac5dff0f214aad14bdebad7574a"
+  },
+  {
+    "path": "docs/adr/0005-clean-lite-layering.md",
+    "sha256": "66c7eebad79fecb5fea9f148f91ebf6dde8467580697cfc64cb8fb41146f024b"
+  },
+  {
+    "path": "docs/adr/0006-mvvm-pragmatic.md",
+    "sha256": "dfde2ff881286c9abddc10925ad2e0517f419288d2f9f05780df414b758c600a"
+  },
+  {
+    "path": "docs/adr/0007-building-block-feature-anatomy.md",
+    "sha256": "f5af207ccdf72768b507b09c1d4eaad19ef0e4e7f63974d619f12eeb5af4e91d"
+  },
+  {
+    "path": "docs/adr/0008-foreground-only.md",
+    "sha256": "8bd4c14ad14f8009ce6329ca2e57615870eb0f6a21ce7b3686936c45ff3c1ae5"
+  },
+  {
+    "path": "docs/adr/0009-datastore-first.md",
+    "sha256": "124f0cd2eef158104f0f7aad7ad876c8d16a731c43f85aecde82d9b582b49365"
+  },
+  {
+    "path": "docs/adr/0010-gradle-check-quality-gate.md",
+    "sha256": "f7b9289cf6b16f4bb2a7c5bf36497dcf71017af3a09f964856fc69fdb773e1cd"
+  },
+  {
+    "path": "docs/adr/0011-coon-deeplink-scheme.md",
+    "sha256": "e58d1eefcaf6b264def5622910bc1a184ef093616cff119c12dc3fe5a1efe96c"
+  },
+  {
+    "path": "docs/adr/0012-lexend-font.md",
+    "sha256": "7afff3d225da45ac9a08b71588595d19041c38a4fcc7e3cee26f695ccf1a6e44"
+  },
+  {
+    "path": "docs/adr/0013-thin-ui-no-sunlight.md",
+    "sha256": "169bbf4e26ad4e928e38a062832b5e226015814a972ad66b9cca80e2b78ec711"
+  },
+  {
+    "path": "docs/adr/0014-midnight-dark-palette-no-tailwind-jit.md",
+    "sha256": "3596a776235e00dd4ed85db75faa14ca95d371308992ab4c4dd8d6cc6f1307b5"
+  },
+  {
+    "path": "docs/adr/0015-home-control-first.md",
+    "sha256": "de5cc1f81fc26e79f927345da77c806bb913b4a5274f82e0d87e0b348c3aab7b"
+  },
+  {
+    "path": "docs/adr/0016-accent-flyme-azure-h207.md",
+    "sha256": "33effeca6c26d25c23b200be97125a1295b6cd3d0e765b406fb6396fe6aed279"
+  },
+  {
+    "path": "docs/adr/0017-side-rail-navigation.md",
+    "sha256": "5c29ac8486920d405289529f9e178980430420becb1a0224275d76d57c4f9fcc"
+  },
+  {
+    "path": "docs/adr/0018-home-bento-3-cot.md",
+    "sha256": "ab9c66c2ef6710ab44df053d404ad70f5ba4f951be77339e6f16820893c373f6"
+  },
+  {
+    "path": "docs/adr/0019-system-theme-source-of-truth.md",
+    "sha256": "ab8669b8834a4e5ddf661e96905efeaee66ca313a143c902f1ef0186ba2b0903"
+  },
+  {
+    "path": "docs/adr/0020-native-framework-runtime.md",
+    "sha256": "433eb02e66c54ed5ae9cf37d81570d61626fa7d11e8f53a84494e8f9d93dde10"
+  },
+  {
+    "path": "docs/architecture.md",
+    "sha256": "9ae6f6a2a44671667186ad9d884691a5d4aef5929e6b87e80ef60455f31072c7"
+  },
+  {
+    "path": "gradle/libs.versions.toml",
+    "sha256": "97250e6f9fb0982358dff86b5e9bca665bb20f895172f67c17fd0923b748d0ae"
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.jar",
+    "sha256": "3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98"
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.properties",
+    "sha256": "d087d7b46a4b10dcce17ed9bd693fa57849cb180f2490cc8e3126b599010b140"
+  },
+  {
+    "path": "gradle.properties",
+    "sha256": "74fecd73ecb20a03d18ce86d2d9c71976fb54bf487429d580a8fb7f8ca2cac02"
+  },
+  {
+    "path": "proguard-rules.pro",
+    "sha256": "6d64886637d38fb3afa4a1ae07c4824334e1f807abc8c655453a4e9a78ca5f38"
+  },
+  {
+    "path": "settings.gradle.kts",
+    "sha256": "429b04a86c0ca53519b99ee8819668db14af86fba3fa95437466c325dfa558f9"
+  },
+  {
+    "path": "src/main/AndroidManifest.xml",
+    "sha256": "e22e362526ac72895a446ce8ae28064716bc5e4d38955df44304f9ab624997c2"
+  },
+  {
+    "path": "src/main/assets/licenses/lexend/OFL.txt",
+    "sha256": "5da8505887d0fa7fe963445fd58852707fda34adfeb65af25c99d152bab285bd"
+  },
+  {
+    "path": "src/main/assets/licenses/lexend/SOURCE.md",
+    "sha256": "22c9a06b0af3c494c5ee52775e4f72d3298995b6934256dfffeda32aa6bfc4f9"
+  },
+  {
+    "path": "src/main/java/app/coon/CoonApplication.kt",
+    "sha256": "92faf91f3fc3ce57b1dbf1c1e10e1db1ce06795a8cb9a500d9b7c0bd86a75720"
+  },
+  {
+    "path": "src/main/java/app/coon/MainActivity.kt",
+    "sha256": "ef1fcf565dd17b1b548db4b0936ee6e9f0f050b9abed0f43c818f0941ad8982a"
+  },
+  {
+    "path": "src/main/java/app/coon/app/CoonNavHost.kt",
+    "sha256": "928fe2c75e8ec5233df6efa089a56e182c94af1a41bd45a10c54ea26481093d5"
+  },
+  {
+    "path": "src/main/java/app/coon/app/CoonRail.kt",
+    "sha256": "cb2ffc3c54f68e28c99fe862118bcdf09348c9c342a099d6c30da20f8fca2629"
+  },
+  {
+    "path": "src/main/java/app/coon/app/CoonStage.kt",
+    "sha256": "18ab7a5e35dd92d409ed6e77874e03836090fab34363991277182c476dc601cf"
+  },
+  {
+    "path": "src/main/java/app/coon/core/designsystem/CoonTheme.kt",
+    "sha256": "97074ccd9371e4ed7d376b9a4e833436ddd60de7ff4a74665fb53f59826a6c2e"
+  },
+  {
+    "path": "src/main/java/app/coon/core/designsystem/CoonTokens.kt",
+    "sha256": "000f77270b72d96140063f91bcfeb3718b264f5825d47aecadedd68f097e9741"
+  },
+  {
+    "path": "src/main/java/app/coon/core/designsystem/CoonTypography.kt",
+    "sha256": "4c40871f4dec7da8a04a6c8ec57816033594dc7544d9aab779e46905549ba7af"
+  },
+  {
+    "path": "src/main/java/app/coon/core/navigation/CoonDestination.kt",
+    "sha256": "1642a23b78c86d00dff297c7fe27af0a09e262d93bce60348abd768a6ceee580"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/apps/navigation/AppsNavigation.kt",
+    "sha256": "b1880c8d6706f307cd9c231a175d8f85bc9a6f8252746543098eca4e23b47c60"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/apps/ui/AppsScreen.kt",
+    "sha256": "019906a72c45a72c7108009829d2692bde56dcd86e3b85185ee7ff0e22a12742"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/home/data/datasource/system/SystemThemeDataSource.kt",
+    "sha256": "11b308b30096407e4155dc48dce937a9cc7926f603abe6be9288328d1a056f39"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/home/di/HomeModule.kt",
+    "sha256": "9f51651ff9e5584ea934b96d4f59d1bd96943e0b351cd52aa14cdf54f044023b"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/home/domain/ThemeMode.kt",
+    "sha256": "d0542f331ab8fbc63f840b4bd2e567eefd89f572583b46734d9c1d449ed97c47"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/home/navigation/HomeNavigation.kt",
+    "sha256": "5006831e609d755f3a9a7742a314d04651d37c6095cf077148dde6e43cf35b4b"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/home/ui/CarDecorCard.kt",
+    "sha256": "6221865e2cdff0a043b5a25b9f5b634370aaaaf78639fa357a6ecf70ba19d1cb"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/home/ui/HomeScreen.kt",
+    "sha256": "86b7954a460e00432b9125c692933429bdb25d8da4718fe9c4d134fae3ce6dc0"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/home/ui/HomeViewModel.kt",
+    "sha256": "fee8131c2af1bb567a150daddf37dd9f5c44ced8d39e988c36978fb853b549ef"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/hub/navigation/HubNavigation.kt",
+    "sha256": "7d2eb567b75089f9eccf086c08f2df458a55699d287580f2350c9a62317688a8"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/hub/ui/HubScreen.kt",
+    "sha256": "63a271a37477e0d5b395db03aa63421fb1e6aca0c62a0d4fcf81dd19e3e7ab7b"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/settings/navigation/SettingsNavigation.kt",
+    "sha256": "1e9c2afe855b95988bb38ff80fb4434d42f90a02b10497d3acb470f6180209f6"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/settings/ui/SettingsScreen.kt",
+    "sha256": "97bce54d884138717fa00e935c8919a22dd6564627e1152584dbe7bc8b081b3c"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/vehicleinfo/navigation/VehicleInfoNavigation.kt",
+    "sha256": "0efa9f68dc5ab4f229944ba0bb6e20e64f82b9b3e55519b27903a7de6cc0e249"
+  },
+  {
+    "path": "src/main/java/app/coon/feature/vehicleinfo/ui/VehicleInfoScreen.kt",
+    "sha256": "210d53ed6e109f43bfe3adc99470f10fb1116e49084136e35c33724c1ad05827"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_apps_bold.xml",
+    "sha256": "25876effc0e6477e5b6c18ac11a44ad454223201b092df1351023417767efa1e"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_apps_linear.xml",
+    "sha256": "711f89dd0e1d1669a7d4c3db5cdf71e537a61e0a40cc283455054d85019c7974"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_home_bold.xml",
+    "sha256": "7299e283ca7844540cac0a50e77edbb145b6a80fa1623fd34306be23257e53c4"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_home_linear.xml",
+    "sha256": "f8ebec2c167a753178ea9fbc92537ca43372ea9fed852a36eb9780abd68c9929"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_hub_bold.xml",
+    "sha256": "ca8b8ca3f148d3aa8f7145f3d2cc12b8aca7a2ccb5fd9d7779217e16f4919a08"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_hub_linear.xml",
+    "sha256": "0da64be4458658136e17554041557b255c5c8fe9b291f3b6a5641a64c8358041"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_settings_bold.xml",
+    "sha256": "7373707310825c56e5ab18d6064bf6427529f35b41651dae66cc1f4752f19385"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_settings_linear.xml",
+    "sha256": "211361c8a3639497bbbf625b4f0973c1a851adcba388a637e3ffb039c95cec76"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_vehicle_info_bold.xml",
+    "sha256": "210a8845df3cc805ea27e7f796c9017260f8eed2122e56f61e6dec88eb4ab228"
+  },
+  {
+    "path": "src/main/res/drawable/ic_rail_vehicle_info_linear.xml",
+    "sha256": "db773815f73ad65c4b377ae449c51bee93fdfd0a7db405adff6caaf5f282165b"
+  },
+  {
+    "path": "src/main/res/drawable/ic_theme_auto.xml",
+    "sha256": "46993da1fa5f8c6ca8ee3b8a19a3c8af0396171c419a1cb904c22fd3788b255b"
+  },
+  {
+    "path": "src/main/res/drawable/ic_theme_dark.xml",
+    "sha256": "2171afa6df21547b0afb8fbd6736ce008942d28ffb1689695456ae1bb3e7ec99"
+  },
+  {
+    "path": "src/main/res/drawable/ic_theme_light.xml",
+    "sha256": "88bb5b160d6b4484864948b6f3f467ab63c834f516a645e0511acce08d250c0c"
+  },
+  {
+    "path": "src/main/res/drawable-nodpi/coolray_gray.webp",
+    "sha256": "341426000eb7eb9affbf8fa26b5914e5d8f052d14e9842865bb593ac302bae3d"
+  },
+  {
+    "path": "src/main/res/drawable-nodpi/coolray_green.webp",
+    "sha256": "c2750eafa2c06a64d81eafb5a68317df2c7b1be555cc3a6c20e3993d50044b4c"
+  },
+  {
+    "path": "src/main/res/drawable-nodpi/coolray_red.webp",
+    "sha256": "e86156187c43c9635365cb3556a07c8713b770f8b0396f3eeec0558cbca12d0b"
+  },
+  {
+    "path": "src/main/res/drawable-nodpi/coolray_silver.webp",
+    "sha256": "d244b5b9f53fac806f03b785d3142801dd1e215d27eb8ee6faee0191536b1b09"
+  },
+  {
+    "path": "src/main/res/drawable-nodpi/coolray_white.webp",
+    "sha256": "14f582c7d211c22b6bfd8b821c443fd4fe92ed9fcf7ac0da912ed0e670c82197"
+  },
+  {
+    "path": "src/main/res/font/lexend_light.ttf",
+    "sha256": "07bf6dcb02fed0e414b268695c54089b9081aae30887da49fec61a60942ca567"
+  },
+  {
+    "path": "src/main/res/font/lexend_medium.ttf",
+    "sha256": "ac109d3848ff23f1dda6cdb2f5e5bdb335811967fc4fb60b5f7b9df5a301c5ba"
+  },
+  {
+    "path": "src/main/res/font/lexend_regular.ttf",
+    "sha256": "e2082c28389e9871d5d77ae9163d5c0c1c259fe39bdac91f73d56a600b61f60f"
+  },
+  {
+    "path": "src/main/res/values/strings.xml",
+    "sha256": "acc5740ec8558f70febee897053bd2583cbcc748efcda42676ba01172fac8354"
+  },
+  {
+    "path": "src/main/res/values/themes.xml",
+    "sha256": "ff3ca398803c400197a45faa2a4c0da8d82a3e7680e5741cc63992268cb4842d"
+  },
+  {
+    "path": "src/test/java/app/coon/feature/home/data/datasource/system/SystemThemeDataSourceTest.kt",
+    "sha256": "bc1957942a4d715196599b698d07fc45cb30b5d9436c6347351055f99a03b3f7"
+  },
+  {
+    "path": "src/test/java/app/coon/feature/home/domain/ThemeModeTest.kt",
+    "sha256": "66f51a35bcb70e240eaead9e2d72d004562a8b9b70f641bb8688d38e7dd8636f"
+  },
+  {
+    "path": "src/test/java/app/coon/feature/home/ui/HomeViewModelTest.kt",
+    "sha256": "38ab98c00a09f7a9d2d756b76729b69acf103e56360cd3794776a3594b449713"
+  }
+]

@@ -1,0 +1,13 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { HuStage } from "../components/hu-stage";
+import { TypographySpecimen } from "../components/typography-specimen";
+
+export const Route = createFileRoute("/hu/")({ component: Page });
+
+function Page() {
+  return (
+    <HuStage>
+      <TypographySpecimen />
+    </HuStage>
+  );
+}

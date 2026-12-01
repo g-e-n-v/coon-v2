@@ -1,0 +1,9 @@
+# Chạy Coon với UID hệ thống và chữ ký platform trên IHU689G
+
+Theo yêu cầu tích hợp giống Coon lab, package `app.coon` dùng `android:sharedUserId="android.uid.system"` và khai báo `NETWORK_SETTINGS` để đọc SSID qua `WifiManager.connectionInfo`, thay vì phụ thuộc vào quyền vị trí runtime. APK cài trên HU phải được ký bằng platform key khớp firmware; `scripts/sign.sh` tạo và kiểm tra artifact này, không đưa private key vào repo. Đây là thay đổi đặc quyền riêng sau migration, thay thế giới hạn không thêm đặc quyền của ADR-0020 trong phạm vi quyết định này. Theo yêu cầu đồng bộ signing và permissions với Coon lab ngày 2026-11-09, manifest khai báo đầy đủ 19 permission của lab, giữ thêm các permission car và vị trí mà Coon hiện tại đang dùng; `allowBackup=false` giống lab. Không sao chép receiver, tính năng quản lý app hay cleartext policy của lab chỉ vì đồng bộ quyền. Quyền khai báo vẫn phải được xác minh granted/AppOps và API thực tế sau cài đặt.
+
+Release Gradle để unsigned như lab, không còn phụ thuộc keystore cá nhân `COON_STORE_*`; bước ký platform tạo artifact deploy riêng. Platform cert phải khớp signer framework của HU, không chỉ khớp tên chứng thư.
+
+Shared UID mở rộng vùng tin cậy sang các package UID 1000 và chỉ được dùng trên HU thuộc quyền quản lý của chủ xe. APK ký khóa release cá nhân hoặc debug mặc định không thể cài vào shared UID hệ thống; artifact cài đặt là `build/outputs/apk/platform/<variant>/Coon.apk`, không phải output Gradle trước khi ký lại.
+
+Không cập nhật đè bản `app.coon` UID riêng sang UID 1000 bằng `adb install -r`. Chuyển đổi lần đầu cần sao lưu dữ liệu, xác nhận việc gỡ bản cũ rồi cài bản platform; script không tự uninstall, xóa dữ liệu hay sửa Package Manager. Emulator cũng phải có chứng thư platform tương thích, không suy ra từ kết quả build hoặc tên AVD.

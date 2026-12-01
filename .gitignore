@@ -1,0 +1,13 @@
+skills-lock.json
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+.scratch/home-driving-modes/hu-debug/
+extracts/decompiled/
+
+.kotlin/

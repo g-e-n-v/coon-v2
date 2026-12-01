@@ -1,0 +1,4 @@
+dist/
+src/route-tree.gen.ts
+
+/node_modules

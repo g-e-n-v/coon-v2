@@ -1,0 +1,26 @@
+1794149069.558  1650  1713 I commit_sys_config_file: [settings-2-0,6]
+         1794150101.105  1650  1674 I configuration_changed: 7168
+         1794150101.106  1650  1674 I am_uid_stopped: 10065
+         1794150101.106  1650  1674 I am_kill : [0,7741,com.android.inputmethod.latin,200,kill all background except]
+         1794150101.106  1650  1674 I am_schedule_service_restart: [0,com.android.inputmethod.latin/.LatinIME,1000]
+         1794150101.109  1650  1674 I am_relaunch_resume_activity: [0,37952686,129,app.coon/.MainActivity]
+         1794150101.117  8803  8803 I am_on_paused_called: [0,app.coon.MainActivity,performPause]
+         1794150101.120  8803  8803 I am_on_stop_called: [0,app.coon.MainActivity,handleRelaunchActivity]
+         1794150101.122  1650  1713 I commit_sys_config_file: [settings-2-0,7]
+         1794150101.125  8803  8803 I am_on_destroy_called: [0,app.coon.MainActivity,performDestroy]
+         1794150101.133  1650  2514 I am_uid_active: 10015
+         1794150101.134  8803  8803 I am_on_create_called: [0,app.coon.MainActivity,performCreate]
+         1794150101.134  8803  8803 I am_on_start_called: [0,app.coon.MainActivity,handleStartActivity]
+         1794150101.134  8803  8803 I am_on_resume_called: [0,app.coon.MainActivity,RESUME_ACTIVITY]
+         1794150101.142  1490  1490 I sf_frame_dur: [app.coon/app.coon.MainActivity#0,1,0,0,0,0,0,1]
+         1794150101.154  1650  4287 I am_proc_died: [0,7578,com.android.launcher3,100,4]
+         1794150101.154  1650  4287 I am_schedule_service_restart: [0,com.android.launcher3/.notification.NotificationListener,10952]
+         1794150101.154  1650  4287 I am_uid_stopped: 10030
+         1794150101.206  1782  1936 I service_manager_stats: [200,56,979493]
+         1794150102.109  1650  1666 I am_uid_running: 10065
+         1794150102.116  1650  2514 I am_proc_start: [0,8859,10065,com.android.inputmethod.latin,service,com.android.inputmethod.latin/.LatinIME]
+         1794150102.116  1650  2514 I am_proc_bound: [0,8859,com.android.inputmethod.latin]
+         1794150102.116  1650  2514 I am_uid_active: 10065
+         1794150102.136  1650  2514 I commit_sys_config_file: [input-subtypes,3]
+         1794150102.858  1650  1713 I commit_sys_config_file: [settings-2-0,12]
+         1794150103.780  1650  1679 I commit_sys_config_file: [package-user-0,3]

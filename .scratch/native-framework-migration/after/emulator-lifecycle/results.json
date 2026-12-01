@@ -1,0 +1,37 @@
+[
+  {
+    "scenario": "renderer provenance native",
+    "status": "PASS",
+    "detail": "native"
+  },
+  {
+    "scenario": "fresh launch defaults white",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "background process death confirmed",
+    "status": "PASS",
+    "detail": "{\"before\": \"11464\", \"after_kill\": \"\"}"
+  },
+  {
+    "scenario": "new process restores silver",
+    "status": "PASS",
+    "detail": "{\"restored_pid\": \"11574\", \"paint\": [\"B\\u1ea1c\"]}"
+  },
+  {
+    "scenario": "framework Activity relaunch confirmed",
+    "status": "PASS",
+    "detail": "density configuration change; framework event and same process required"
+  },
+  {
+    "scenario": "Activity recreation retains silver",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  },
+  {
+    "scenario": "external link Back matches baseline",
+    "status": "FAIL",
+    "detail": "{\"expected\": [{\"route\": \"home\", \"step\": \"opened\", \"state\": \"home\"}, {\"route\": \"home\", \"step\": \"back-one\", \"state\": \"outside\"}, {\"route\": \"home\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"home\", \"step\": \"repeated-live-back\", \"state\": \"outside\"}, {\"route\": \"apps\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"apps\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"apps\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"apps\", \"step\": \"repeated-live-back\", \"state\": \"home\"}, {\"route\": \"hub\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"hub\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"hub\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"hub\", \"step\": \"repeated-live-back\", \"state\": \"home\"}, {\"route\": \"settings\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"settings\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"settings\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"settings\", \"step\": \"repeated-live-back\", \"state\": \"home\"}, {\"route\": \"vehicle-info\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"vehicle-info\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"vehicle-info\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"vehicle-info\", \"step\": \"repeated-live-back\", \"state\": \"home\"}], \"actual\": [{\"route\": \"home\", \"step\": \"opened\", \"state\": \"home\"}, {\"route\": \"home\", \"step\": \"back-one\", \"state\": \"outside\"}, {\"route\": \"home\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"home\", \"step\": \"repeated-live-back\", \"state\": \"home\"}, {\"route\": \"apps\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"apps\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"apps\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"apps\", \"step\": \"repeated-live-back\", \"state\": \"home\"}, {\"route\": \"hub\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"hub\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"hub\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"hub\", \"step\": \"repeated-live-back\", \"state\": \"home\"}, {\"route\": \"settings\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"settings\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"settings\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"settings\", \"step\": \"repeated-live-back\", \"state\": \"home\"}, {\"route\": \"vehicle-info\", \"step\": \"opened\", \"state\": \"stub\"}, {\"route\": \"vehicle-info\", \"step\": \"back-one\", \"state\": \"home\"}, {\"route\": \"vehicle-info\", \"step\": \"back-two\", \"state\": \"outside\"}, {\"route\": \"vehicle-info\", \"step\": \"repeated-live-back\", \"state\": \"home\"}]}"
+  }
+]

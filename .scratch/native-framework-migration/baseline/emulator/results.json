@@ -1,0 +1,152 @@
+[
+  {
+    "scenario": "fresh launch defaults white",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "select Trắng",
+    "status": "PASS",
+    "detail": "['Trắng']"
+  },
+  {
+    "scenario": "select Đỏ",
+    "status": "PASS",
+    "detail": "['Đỏ']"
+  },
+  {
+    "scenario": "select Xám",
+    "status": "PASS",
+    "detail": "['Xám']"
+  },
+  {
+    "scenario": "select Xanh cổ vịt",
+    "status": "PASS",
+    "detail": "['Xanh cổ vịt']"
+  },
+  {
+    "scenario": "select Bạc",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  },
+  {
+    "scenario": "rail apps",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "back apps returns home retaining silver",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  },
+  {
+    "scenario": "rail hub",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "back hub returns home retaining silver",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  },
+  {
+    "scenario": "rail settings",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "back settings returns home retaining silver",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  },
+  {
+    "scenario": "rail vehicle-info",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "back vehicle-info returns home retaining silver",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  },
+  {
+    "scenario": "background process restoration retains silver",
+    "status": "PASS",
+    "detail": "['Bạc']"
+  },
+  {
+    "scenario": "force-stop resets white",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "cold link home",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "cold link apps",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "cold link hub",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "cold link settings",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "cold link vehicle-info",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "live link home",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "live link apps",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "live link hub",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "live link settings",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "live link vehicle-info",
+    "status": "FAIL",
+    "detail": ""
+  },
+  {
+    "scenario": "unknown link falls back home",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "malformed link falls back home",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "theme no renders home",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "scenario": "theme yes renders home",
+    "status": "PASS",
+    "detail": ""
+  }
+]

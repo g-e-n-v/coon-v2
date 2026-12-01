@@ -1,0 +1,23 @@
+naming:
+  FunctionNaming:
+    active: true
+    ignoreAnnotated:
+      - 'Composable'
+  MatchingDeclarationName:
+    active: false
+
+exceptions:
+  TooGenericExceptionCaught:
+    excludes:
+      # Biên integration hệ thống: vendor Car service ném exception không định trước;
+      # bắt Exception rồi log/degrade/rethrow là hợp đồng của layer này (docs/architecture.md mục 6).
+      - '**/data/datasource/system/**'
+      - '**/core/vehicle/**'
+
+style:
+  # Đồng bộ với ktlint (140) để hai tool thống nhất một ngưỡng độ dài dòng.
+  MaxLineLength:
+    maxLineLength: 140
+  ReturnCount:
+    # Guard clause (early return) là idiom Kotlin, không đếm như return thường.
+    excludeGuardClauses: true

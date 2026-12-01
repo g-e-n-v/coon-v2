@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hub_catalog_error">Không tải được Hub. Kiểm tra kết nối mạng rồi thử lại.</string>
+    <string name="hub_operation_error">Thao tác chưa hoàn tất. Kiểm tra mạng, dung lượng trống và khả năng tương thích rồi thử lại.</string>
+    <string name="hub_missing_dependency">Ứng dụng cần cài thêm để sử dụng</string>
+    <string name="hub_hook_error">Đã thay đổi ứng dụng nhưng không khởi động được dịch vụ sau thao tác.</string>
+    <string name="hub_reboot_error">Không khởi động lại được HU.</string>
+    <string name="hub_permission_error">Đã cài nhưng chưa cấp đủ quyền runtime. Vào Ứng dụng, chọn ứng dụng rồi bấm \"Cấp tất cả quyền còn thiếu\".</string>
+</resources>

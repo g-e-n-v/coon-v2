@@ -1,0 +1,416 @@
+[
+  {
+    "icon": "cloudy-day-1",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/cloudy-day-1.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_cloudy_day_1.xml",
+    "paintedBounds": [
+      7.0,
+      13.0,
+      48.3125,
+      43.40625
+    ],
+    "getBBox": [
+      8,
+      14,
+      39.70000076293945,
+      28.799999237060547
+    ],
+    "crop": [
+      5.5,
+      11.5,
+      44.3125,
+      33.40625
+    ]
+  },
+  {
+    "icon": "cloudy-day-2",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/cloudy-day-2.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_cloudy_day_2.xml",
+    "paintedBounds": [
+      7.0,
+      13.0,
+      48.3125,
+      43.40625
+    ],
+    "getBBox": [
+      8,
+      14,
+      39.70000076293945,
+      28.799999237060547
+    ],
+    "crop": [
+      5.5,
+      11.5,
+      44.3125,
+      33.40625
+    ]
+  },
+  {
+    "icon": "cloudy-night-1",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/cloudy-night-1.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_cloudy_night_1.xml",
+    "paintedBounds": [
+      15.5,
+      15.1875,
+      56.15625,
+      43.40625
+    ],
+    "getBBox": [
+      16.10000228881836,
+      15.199999809265137,
+      40.05999755859375,
+      27.599998474121094
+    ],
+    "crop": [
+      14.0,
+      13.6875,
+      43.65625,
+      31.21875
+    ]
+  },
+  {
+    "icon": "cloudy-night-2",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/cloudy-night-2.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_cloudy_night_2.xml",
+    "paintedBounds": [
+      15.5,
+      15.1875,
+      56.15625,
+      43.40625
+    ],
+    "getBBox": [
+      16.10000228881836,
+      15.199999809265137,
+      40.05999755859375,
+      27.599998474121094
+    ],
+    "crop": [
+      14.0,
+      13.6875,
+      43.65625,
+      31.21875
+    ]
+  },
+  {
+    "icon": "cloudy",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/cloudy.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_cloudy.xml",
+    "paintedBounds": [
+      15.5,
+      14.53125,
+      48.3125,
+      43.40625
+    ],
+    "getBBox": [
+      16.10000228881836,
+      14.90000057220459,
+      31.599998474121094,
+      27.89999771118164
+    ],
+    "crop": [
+      14.0,
+      13.03125,
+      35.8125,
+      31.875
+    ]
+  },
+  {
+    "icon": "day",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/day.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_day.xml",
+    "paintedBounds": [
+      19.0,
+      19.0,
+      45.0,
+      45.0
+    ],
+    "getBBox": [
+      20,
+      20,
+      24,
+      24
+    ],
+    "crop": [
+      17.5,
+      17.5,
+      29.0,
+      29.0
+    ]
+  },
+  {
+    "icon": "night",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/night.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_night.xml",
+    "paintedBounds": [
+      21.5,
+      21.5,
+      45.21875,
+      44.21875
+    ],
+    "getBBox": [
+      21.5,
+      21.5,
+      23.700000762939453,
+      21.700000762939453
+    ],
+    "crop": [
+      20.0,
+      20.0,
+      26.71875,
+      25.71875
+    ]
+  },
+  {
+    "icon": "rainy-2",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/rainy-2.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_rainy_2.xml",
+    "paintedBounds": [
+      7.0,
+      13.0,
+      48.3125,
+      49.90625
+    ],
+    "getBBox": [
+      8,
+      14,
+      39.70000076293945,
+      38.821380615234375
+    ],
+    "crop": [
+      5.5,
+      11.5,
+      44.3125,
+      39.90625
+    ]
+  },
+  {
+    "icon": "rainy-3",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/rainy-3.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_rainy_3.xml",
+    "paintedBounds": [
+      7.0,
+      13.0,
+      48.3125,
+      50.90625
+    ],
+    "getBBox": [
+      8,
+      14,
+      39.70000076293945,
+      40.8632698059082
+    ],
+    "crop": [
+      5.5,
+      11.5,
+      44.3125,
+      40.90625
+    ]
+  },
+  {
+    "icon": "rainy-4",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/rainy-4.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_rainy_4.xml",
+    "paintedBounds": [
+      15.5,
+      19.875,
+      48.3125,
+      49.90625
+    ],
+    "getBBox": [
+      16.10000228881836,
+      20.5,
+      31.599998474121094,
+      32.321380615234375
+    ],
+    "crop": [
+      14.0,
+      18.375,
+      35.8125,
+      33.03125
+    ]
+  },
+  {
+    "icon": "rainy-5",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/rainy-5.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_rainy_5.xml",
+    "paintedBounds": [
+      15.5,
+      19.875,
+      48.3125,
+      50.90625
+    ],
+    "getBBox": [
+      16.10000228881836,
+      20.5,
+      31.599998474121094,
+      34.3632698059082
+    ],
+    "crop": [
+      14.0,
+      18.375,
+      35.8125,
+      34.03125
+    ]
+  },
+  {
+    "icon": "rainy-6",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/rainy-6.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_rainy_6.xml",
+    "paintedBounds": [
+      15.5,
+      19.875,
+      48.3125,
+      51.65625
+    ],
+    "getBBox": [
+      16.10000228881836,
+      20.5,
+      31.599998474121094,
+      35.057861328125
+    ],
+    "crop": [
+      14.0,
+      18.375,
+      35.8125,
+      34.78125
+    ]
+  },
+  {
+    "icon": "snowy-2",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/snowy-2.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_snowy_2.xml",
+    "paintedBounds": [
+      7.0,
+      13.0,
+      48.3125,
+      50.125
+    ],
+    "getBBox": [
+      8,
+      14,
+      39.70000076293945,
+      35.5
+    ],
+    "crop": [
+      5.5,
+      11.5,
+      44.3125,
+      40.125
+    ]
+  },
+  {
+    "icon": "snowy-3",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/snowy-3.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_snowy_3.xml",
+    "paintedBounds": [
+      7.0,
+      13.0,
+      48.3125,
+      50.125
+    ],
+    "getBBox": [
+      8,
+      14,
+      39.70000076293945,
+      35.5
+    ],
+    "crop": [
+      5.5,
+      11.5,
+      44.3125,
+      40.125
+    ]
+  },
+  {
+    "icon": "snowy-4",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/snowy-4.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_snowy_4.xml",
+    "paintedBounds": [
+      15.5,
+      19.875,
+      48.3125,
+      50.125
+    ],
+    "getBBox": [
+      16.10000228881836,
+      20.5,
+      31.599998474121094,
+      29
+    ],
+    "crop": [
+      14.0,
+      18.375,
+      35.8125,
+      33.25
+    ]
+  },
+  {
+    "icon": "snowy-5",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/snowy-5.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_snowy_5.xml",
+    "paintedBounds": [
+      15.5,
+      19.875,
+      48.3125,
+      50.125
+    ],
+    "getBBox": [
+      16.10000228881836,
+      20.5,
+      31.599998474121094,
+      29
+    ],
+    "crop": [
+      14.0,
+      18.375,
+      35.8125,
+      33.25
+    ]
+  },
+  {
+    "icon": "snowy-6",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/snowy-6.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_snowy_6.xml",
+    "paintedBounds": [
+      15.5,
+      19.875,
+      48.3125,
+      50.125
+    ],
+    "getBBox": [
+      16.10000228881836,
+      20.5,
+      31.599998474121094,
+      29
+    ],
+    "crop": [
+      14.0,
+      18.375,
+      35.8125,
+      33.25
+    ]
+  },
+  {
+    "icon": "thunder",
+    "svg": "/Users/lucle/code/01-personal/coon/prototype/src/assets/weather-icons/thunder.svg",
+    "vector": "/Users/lucle/code/01-personal/coon/src/main/res/drawable/ic_wx_thunder.xml",
+    "paintedBounds": [
+      15.5,
+      16.53125,
+      48.3125,
+      55.90625
+    ],
+    "getBBox": [
+      16.10000228881836,
+      16.900001525878906,
+      31.599998474121094,
+      38.619998931884766
+    ],
+    "crop": [
+      14.0,
+      15.03125,
+      35.8125,
+      42.375
+    ]
+  }
+]

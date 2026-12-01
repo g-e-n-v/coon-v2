@@ -1,0 +1,25 @@
+         1794150505.065  1650  1713 I commit_sys_config_file: [settings-2-0,4]
+         1794150505.127  1650  1674 I configuration_changed: 7168
+         1794150505.128  1650  1674 I am_uid_stopped: 10065
+         1794150505.128  1650  1674 I am_kill : [0,11845,com.android.inputmethod.latin,200,kill all background except]
+         1794150505.128  1650  1674 I am_schedule_service_restart: [0,com.android.inputmethod.latin/.LatinIME,1000]
+         1794150505.138  1650  1674 I am_relaunch_resume_activity: [0,143795987,173,app.coon/.MainActivity]
+         1794150505.140 14111 14111 I am_on_paused_called: [0,app.coon.MainActivity,performPause]
+         1794150505.142 14111 14111 I am_on_stop_called: [0,app.coon.MainActivity,handleRelaunchActivity]
+         1794150505.142 14111 14111 I am_on_destroy_called: [0,app.coon.MainActivity,performDestroy]
+         1794150505.147  1490  1490 I sf_frame_dur: [app.coon/app.coon.MainActivity#0,1,0,0,1,0,0,0]
+         1794150505.163  1650  3256 I am_uid_active: 10015
+         1794150505.181 14111 14111 I am_on_create_called: [0,app.coon.MainActivity,performCreate]
+         1794150505.187 14111 14111 I am_on_start_called: [0,app.coon.MainActivity,handleStartActivity]
+         1794150505.188 14111 14111 I am_on_resume_called: [0,app.coon.MainActivity,RESUME_ACTIVITY]
+         1794150505.195  1650  3100 I am_proc_died: [0,11686,com.android.launcher3,100,4]
+         1794150505.195  1650  3100 I am_schedule_service_restart: [0,com.android.launcher3/.notification.NotificationListener,10933]
+         1794150505.195  1650  3100 I am_uid_stopped: 10030
+         1794150505.363  1650  1713 I commit_sys_config_file: [settings-2-0,11]
+         1794150506.140  1650  1666 I am_uid_running: 10065
+         1794150506.151  1650  1668 I am_proc_start: [0,14165,10065,com.android.inputmethod.latin,service,com.android.inputmethod.latin/.LatinIME]
+         1794150506.159  1650  3759 I am_proc_bound: [0,14165,com.android.inputmethod.latin]
+         1794150506.160  1650  3759 I am_uid_active: 10065
+         1794150506.176  1650  3759 I commit_sys_config_file: [input-subtypes,4]
+         1794150507.078  1650  1713 I commit_sys_config_file: [settings-2-0,55]
+         1794150508.125  1650  1713 I commit_sys_config_file: [settings-2-0,37]

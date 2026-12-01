@@ -1,0 +1,12 @@
+[
+  {
+    "scenario": "renderer provenance native",
+    "status": "PASS",
+    "detail": "native"
+  },
+  {
+    "scenario": "fresh launch defaults white",
+    "status": "PASS",
+    "detail": ""
+  }
+]
